@@ -14,7 +14,7 @@
     "@testing-library/user-event": "^12.8.3",
     "aos": "^2.3.4",
     "availity-reactstrap-validation": "^2.7.1",
-    "axios": "^0.21.1",
+    "axios": "^0.30.3",
     "bootstrap": "^5.1.0",
     "bootstrap-icons": "^1.5.0",
     "classnames": "^2.3.1",
